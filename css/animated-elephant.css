@@ -1,0 +1,106 @@
+/* ==========================================================================
+   Royal Wedding Invitation — Global Scroll-Controlled Animated Baby Elephant
+   Accompanies visitors throughout the wedding journey with smooth,
+   scroll-synchronized marching and instant pause when idle.
+   ========================================================================== */
+
+.scroll-animated-elephant {
+  position: fixed;
+  bottom: 12px;
+  left: 0;
+  width: 85px;
+  height: 76.5px; /* 85px * (180 / 200) = 76.5px (proportional 200:180 aspect ratio) */
+  z-index: 95; /* Floats above falling petals (90) and section backgrounds, below navbar/modals */
+  pointer-events: none;
+  user-select: none;
+  -webkit-user-select: none;
+  contain: layout style paint;
+  will-change: transform;
+  transform: translate3d(14px, 0, 0);
+  transition: transform 0.08s ease-out;
+}
+
+/* Direction flipping container: faces right when scrolling down, faces left when scrolling up */
+.elephant-inner {
+  width: 100%;
+  height: 100%;
+  position: relative;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  transition: transform 0.25s cubic-bezier(0.2, 0.8, 0.25, 1);
+  transform-origin: center bottom;
+}
+
+.elephant-inner.face-left {
+  transform: scaleX(-1);
+}
+
+/* High-performance Canvas element for walk cycle playback & instantaneous freeze */
+.elephant-canvas {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+  pointer-events: none;
+  filter: drop-shadow(0 4px 8px rgba(0, 0, 0, 0.15));
+}
+
+/* Fallback image styling for non-canvas environments */
+.elephant-fallback {
+  display: none;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  pointer-events: none;
+  filter: drop-shadow(0 4px 8px rgba(0, 0, 0, 0.15));
+}
+
+.no-canvas .elephant-canvas {
+  display: none;
+}
+
+.no-canvas .elephant-fallback {
+  display: block;
+}
+
+/* ==========================================================================
+   Responsive Sizes (Desktop: 85px, Tablet: 70px, Mobile: 55px)
+   ========================================================================== */
+
+/* Tablet (iPad, Surface, 768px - 1024px) */
+@media (max-width: 1024px) {
+  .scroll-animated-elephant {
+    width: 70px;
+    height: 63px;
+    bottom: 10px;
+  }
+}
+
+/* Mobile Devices (Smartphones, <= 640px) */
+@media (max-width: 640px) {
+  .scroll-animated-elephant {
+    width: 55px;
+    height: 49.5px;
+    bottom: calc(8px + env(safe-area-inset-bottom, 0px));
+  }
+}
+
+/* Very compact mobile devices (<= 360px) */
+@media (max-width: 360px) {
+  .scroll-animated-elephant {
+    width: 50px;
+    height: 45px;
+    bottom: calc(6px + env(safe-area-inset-bottom, 0px));
+  }
+}
+
+/* Respect user accessibility motion settings */
+@media (prefers-reduced-motion: reduce) {
+  .scroll-animated-elephant {
+    transition: none;
+  }
+  .elephant-inner {
+    transition: none;
+  }
+}

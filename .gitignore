@@ -1,0 +1,24 @@
+# Dependencies & Build Output
+node_modules/
+dist/
+
+# Environment Variables (keep template .env.example)
+.env
+.env.*
+!.env.example
+
+# Local Scratch, Browser Profiles, Screenshots & Test Artifacts
+scratch/
+_chrome_profile*/
+browser_profile*/
+_verify_*.html
+test-results/
+playwright-report/
+*.log
+
+# Backup Files
+*.bak
+
+# OS Metadata
+.DS_Store
+Thumbs.db

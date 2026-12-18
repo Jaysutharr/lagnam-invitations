@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Wedding Wishes | Purvita &amp; Akshat</title>
+    <meta name="description" content="Read heartfelt wedding wishes and blessings for Purvita & Akshat." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,400;1,600&family=Montserrat:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./css/admin.css" />
+    <!-- Global Falling Petals & Leaves Stylesheet -->
+    <link rel="stylesheet" href="./css/falling-petals.css" />
+    <!-- Global Animated Baby Elephant Stylesheet -->
+    <link rel="stylesheet" href="./css/animated-elephant.css" />
+  </head>
+  <body>
+    <div class="admin-page-shell">
+      <div id="publicWishesShell" class="admin-shell">
+        <header class="admin-topbar">
+          <a class="admin-brand-mark" href="./main.html">
+            <img class="admin-brand-lotus" src="./assets/lotus 0.png" alt="Lotus emblem" />
+            <span class="admin-brand-text">
+              <span class="admin-brand-eyebrow">Heartfelt Guestbook</span>
+              <span class="admin-brand-names">Purvita &amp; Akshat</span>
+            </span>
+          </a>
+
+          <div class="admin-topbar-actions">
+            <a class="admin-btn admin-btn--secondary" href="./main.html#wishes">View Website</a>
+            <button type="button" id="wishesRefreshBtn" class="admin-btn admin-btn--secondary">Refresh</button>
+          </div>
+        </header>
+
+        <section class="admin-hero-banner" aria-labelledby="wishesPageHeading">
+          <div>
+            <p class="admin-hero-eyebrow">Blessings &amp; Love</p>
+            <h1 id="wishesPageHeading" class="admin-hero-title">Wedding Wishes</h1>
+            <p class="admin-hero-subtitle">Read heartfelt wishes and blessings shared by family and friends.</p>
+          </div>
+
+          <div class="admin-stats-group" aria-label="Wishes summary">
+            <div class="admin-stat-box">
+              <strong id="wishesTotalCount">0</strong>
+              <span>Total Wishes</span>
+            </div>
+            <div class="admin-stat-box">
+              <strong id="wishesVisibleCount">0</strong>
+              <span>Showing</span>
+            </div>
+          </div>
+        </section>
+
+        <section class="admin-toolbar" aria-label="Search and sort wishes">
+          <div class="admin-field">
+            <label class="admin-label" for="wishesSearchInput">Search Wishes</label>
+            <div class="admin-search-wrap">
+              <input
+                type="search"
+                id="wishesSearchInput"
+                class="admin-input"
+                placeholder="Search by guest name or wish message..."
+              />
+              <button type="button" id="wishesClearSearchBtn" class="admin-btn admin-btn--secondary" hidden>Clear</button>
+            </div>
+          </div>
+
+          <div class="admin-field admin-sort-wrap">
+            <label class="admin-label" for="wishesSortSelect">Sort By</label>
+            <select id="wishesSortSelect" class="admin-select">
+              <option value="newest">Newest First</option>
+              <option value="oldest">Oldest First</option>
+              <option value="name-asc">Guest Name (A &ndash; Z)</option>
+              <option value="name-desc">Guest Name (Z &ndash; A)</option>
+            </select>
+          </div>
+        </section>
+
+        <p id="wishesStatusBanner" class="admin-feedback" role="status" aria-live="polite" hidden></p>
+
+        <main aria-label="Guest wishes list">
+          <div id="publicWishesList" class="admin-wishes-list"></div>
+        </main>
+      </div>
+    </div>
+
+    <script type="module" src="./js/wedding-wishes.js"></script>
+    <!-- Global Falling Petals & Golden Leaves Component -->
+    <script type="module" src="./js/falling-petals.js"></script>
+    <!-- Global Scroll-Controlled Animated Baby Elephant Component -->
+    <script type="module" src="./js/animated-elephant.js"></script>
+  </body>
+</html>

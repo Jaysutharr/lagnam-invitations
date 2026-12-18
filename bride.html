@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bride's Side Wedding Events | Lagnam</title>
+  
+  <!-- Google Fonts Preconnect & Stylesheets -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=Montserrat:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400&display=swap"
+    rel="stylesheet">
+  
+  <!-- Bride's Side Dedicated Stylesheet -->
+  <link rel="stylesheet" href="./css/bride.css">
+  <!-- Global Falling Petals & Leaves Stylesheet -->
+  <link rel="stylesheet" href="./css/falling-petals.css">
+  <!-- Global Animated Baby Elephant Stylesheet -->
+  <link rel="stylesheet" href="./css/animated-elephant.css">
+</head>
+<body class="bride-page">
+
+  <!-- SVG Global Definitions (Arch Card Gradients) -->
+  <svg width="0" height="0" style="position:absolute;visibility:hidden;" aria-hidden="true">
+    <defs>
+      <radialGradient id="cardGrad" cx="50%" cy="30%" r="70%">
+        <stop offset="0%" stop-color="#fff8f5" />
+        <stop offset="55%" stop-color="#fae2dc" />
+        <stop offset="100%" stop-color="#f5d0c7" />
+      </radialGradient>
+      <linearGradient id="goldBorder" x1="0%" y1="0%" x2="100%" y2="100%">
+        <stop offset="0%" stop-color="#e4bc7a" />
+        <stop offset="40%" stop-color="#b6883e" />
+        <stop offset="70%" stop-color="#d4a762" />
+        <stop offset="100%" stop-color="#9d6d2b" />
+      </linearGradient>
+    </defs>
+  </svg>
+
+  <!-- Top Navigation: Back to Home Button -->
+  <nav class="bride-top-nav" aria-label="Breadcrumb Navigation">
+    <a href="main.html#wedding-events" class="bride-back-btn" aria-label="Back to Wedding Events Home">
+      <span class="back-arrow" aria-hidden="true">&larr;</span>
+      <span>Back to Home</span>
+    </a>
+  </nav>
+
+  <!-- Top-Left Corner Golden Leaves Foliage -->
+  <div class="bride-leaf-corner bride-leaf-corner--left" aria-hidden="true">
+    <img src="./assets/left leaves.png" alt="" class="bride-leaf-img bride-leaf-img--left" draggable="false" />
+  </div>
+
+  <!-- Top-Right Corner Golden Leaves Foliage -->
+  <div class="bride-leaf-corner bride-leaf-corner--right" aria-hidden="true">
+    <img src="./assets/right leaves.png" alt="" class="bride-leaf-img bride-leaf-img--right" draggable="false" />
+  </div>
+
+  <!-- Hanging Golden Lanterns Flanking the Header -->
+  <div class="bride-lanterns" aria-hidden="true">
+    <div class="bride-lantern bride-lantern--left-outer">
+      <div class="bride-lantern-chain"></div>
+      <img src="./assets/bride-lantern.png" alt="" class="bride-lantern-img" draggable="false" />
+    </div>
+    <div class="bride-lantern bride-lantern--left-inner">
+      <div class="bride-lantern-chain"></div>
+      <img src="./assets/bride-lantern.png" alt="" class="bride-lantern-img" draggable="false" />
+    </div>
+    <div class="bride-lantern bride-lantern--right-inner">
+      <div class="bride-lantern-chain"></div>
+      <img src="./assets/bride-lantern.png" alt="" class="bride-lantern-img" draggable="false" />
+    </div>
+    <div class="bride-lantern bride-lantern--right-outer">
+      <div class="bride-lantern-chain"></div>
+      <img src="./assets/bride-lantern.png" alt="" class="bride-lantern-img" draggable="false" />
+    </div>
+  </div>
+
+  <!-- Falling Golden Leaves Overlay (Gentle floating & natural drift) -->
+  <div class="bride-falling-leaves" aria-hidden="true">
+    <!-- Left Flank Drifting Leaves -->
+    <div class="b-fall-leaf b-fall-leaf--1">
+      <div class="b-fall-sway">
+        <img src="./assets/story-leaf-1.png" alt="" class="b-fall-img" draggable="false" />
+      </div>
+    </div>
+    <div class="b-fall-leaf b-fall-leaf--2">
+      <div class="b-fall-sway">
+        <img src="./assets/story-leaf-2.png" alt="" class="b-fall-img" draggable="false" />
+      </div>
+    </div>
+    <div class="b-fall-leaf b-fall-leaf--3">
+      <div class="b-fall-sway">
+        <img src="./assets/story-leaf-3.png" alt="" class="b-fall-img" draggable="false" />
+      </div>
+    </div>
+
+    <!-- Right Flank Drifting Leaves -->
+    <div class="b-fall-leaf b-fall-leaf--4">
+      <div class="b-fall-sway">
+        <img src="./assets/story-leaf-1.png" alt="" class="b-fall-img" draggable="false" />
+      </div>
+    </div>
+    <div class="b-fall-leaf b-fall-leaf--5">
+      <div class="b-fall-sway">
+        <img src="./assets/story-leaf-2.png" alt="" class="b-fall-img" draggable="false" />
+      </div>
+    </div>
+    <div class="b-fall-leaf b-fall-leaf--6">
+      <div class="b-fall-sway">
+        <img src="./assets/story-leaf-3.png" alt="" class="b-fall-img" draggable="false" />
+      </div>
+    </div>
+  </div>
+
+  <!-- Main Bride's Side Content Container -->
+  <main class="bride-events-container">
+
+    <!-- Header Section -->
+    <header class="bride-header">
+      <!-- Golden Lotus Ornament -->
+      <div class="bride-lotus-wrap" aria-hidden="true">
+        <img src="./assets/wedding_events_lotus_header.png" alt="" class="bride-lotus-img" draggable="false" />
+      </div>
+
+      <!-- Main Title -->
+      <h1 class="bride-title">Bride's Side</h1>
+
+      <!-- Subtitle with Diamond Dividers -->
+      <div class="bride-subtitle-wrap">
+        <span class="bride-subtitle-line" aria-hidden="true"></span>
+        <span class="bride-subtitle-diamond" aria-hidden="true">&#9670;</span>
+        <h2 class="bride-subtitle">OUR WEDDING EVENTS</h2>
+        <span class="bride-subtitle-diamond" aria-hidden="true">&#9670;</span>
+        <span class="bride-subtitle-line" aria-hidden="true"></span>
+      </div>
+
+      <!-- Description -->
+      <p class="bride-description">Join us to celebrate the special moments of the bride's family</p>
+
+      <!-- Decorative Heart Divider -->
+      <div class="bride-heart-divider" aria-hidden="true">
+        <span class="bride-divider-line"></span>
+        <span class="bride-heart-symbol">&#9829;</span>
+        <span class="bride-divider-line"></span>
+      </div>
+    </header>
+
+    <!-- Six Wedding Event Cards Grid -->
+    <section class="bride-cards-grid" aria-label="Bride's Side Events">
+
+      <!-- Card 1: Ganesh Sthapana / Mandap Muhurt -->
+      <article class="bride-card">
+        <svg class="bride-card-svg-bg" viewBox="0 0 295 495" preserveAspectRatio="none" aria-hidden="true">
+          <polygon points="147,6 142,10 133,16 118,22 99,28 83,34 77,40 60,46 56,52 42,58 33,64 27,70 23,76 20,82 19,88 17,94 12,100 9,106 8,112 8,118 8,124 8,130 8,136 8,142 8,148 8,154 8,160 8,166 8,172 8,178 8,184 8,190 8,196 8,202 8,208 8,214 8,220 8,226 8,232 8,238 8,244 8,250 8,256 8,262 8,268 8,274 8,280 8,286 8,292 8,298 8,304 8,310 8,316 8,322 8,328 8,334 8,340 8,346 8,352 8,358 8,364 8,370 8,376 8,382 8,388 8,394 8,400 8,406 8,412 8,418 8,424 8,430 8,436 10,442 12,448 16,454 20,460 26,466 35,472 55,478 60,484 147,492 238,484 243,478 263,472 271,466 277,460 281,454 285,448 287,442 289,436 289,430 289,424 289,418 289,412 289,406 289,400 289,394 289,388 289,382 289,376 289,370 289,364 289,358 289,352 289,346 289,340 289,334 289,328 289,322 289,316 289,310 289,304 289,298 289,292 289,286 289,280 289,274 289,268 289,262 289,256 289,250 289,244 289,238 289,232 289,226 289,220 289,214 289,208 289,202 289,196 289,190 289,184 289,178 289,172 289,166 289,160 289,154 289,148 289,142 289,136 289,130 289,124 289,118 289,112 288,106 285,100 280,94 278,88 277,82 274,76 270,70 264,64 255,58 241,52 236,46 220,40 213,34 197,28 178,22 164,16 154,10"
+            fill="url(#cardGrad)" stroke="url(#goldBorder)" stroke-width="2" stroke-linejoin="round" />
+        </svg>
+
+        <div class="bride-card-content">
+          <img src="./assets/bride-card-lotus.png" alt="" class="bride-card-top-lotus" draggable="false" />
+          
+          <div class="bride-card-art-wrap">
+            <img src="./assets/bride-event-1-ganesh.png" alt="Lord Ganesha Illustration" class="bride-card-art-img" draggable="false" />
+          </div>
+
+          <h3 class="bride-card-title">Ganesh Sthapana /<br>Mandap Muhurt</h3>
+
+          <div class="bride-card-divider" aria-hidden="true">
+            <span class="bride-card-divider-line"></span>
+            <span class="bride-card-divider-diamond">&#9670;</span>
+            <span class="bride-card-divider-line"></span>
+          </div>
+
+          <div class="bride-card-meta">
+            <div class="bride-meta-row">
+              <svg class="bride-meta-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+                <line x1="16" y1="2" x2="16" y2="6"></line>
+                <line x1="8" y1="2" x2="8" y2="6"></line>
+                <line x1="3" y1="10" x2="21" y2="10"></line>
+              </svg>
+              <span>01/02/27</span>
+            </div>
+            <div class="bride-meta-row">
+              <svg class="bride-meta-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <circle cx="12" cy="12" r="10"></circle>
+                <polyline points="12 6 12 12 16 14"></polyline>
+              </svg>
+              <span>04:30 PM</span>
+            </div>
+          </div>
+
+          <img src="./assets/bride-card-lotus.png" alt="" class="bride-card-bot-lotus" draggable="false" />
+        </div>
+      </article>
+
+      <!-- Card 2: Sangeet -->
+      <article class="bride-card">
+        <svg class="bride-card-svg-bg" viewBox="0 0 295 495" preserveAspectRatio="none" aria-hidden="true">
+          <polygon points="147,6 142,10 133,16 118,22 99,28 83,34 77,40 60,46 56,52 42,58 33,64 27,70 23,76 20,82 19,88 17,94 12,100 9,106 8,112 8,118 8,124 8,130 8,136 8,142 8,148 8,154 8,160 8,166 8,172 8,178 8,184 8,190 8,196 8,202 8,208 8,214 8,220 8,226 8,232 8,238 8,244 8,250 8,256 8,262 8,268 8,274 8,280 8,286 8,292 8,298 8,304 8,310 8,316 8,322 8,328 8,334 8,340 8,346 8,352 8,358 8,364 8,370 8,376 8,382 8,388 8,394 8,400 8,406 8,412 8,418 8,424 8,430 8,436 10,442 12,448 16,454 20,460 26,466 35,472 55,478 60,484 147,492 238,484 243,478 263,472 271,466 277,460 281,454 285,448 287,442 289,436 289,430 289,424 289,418 289,412 289,406 289,400 289,394 289,388 289,382 289,376 289,370 289,364 289,358 289,352 289,346 289,340 289,334 289,328 289,322 289,316 289,310 289,304 289,298 289,292 289,286 289,280 289,274 289,268 289,262 289,256 289,250 289,244 289,238 289,232 289,226 289,220 289,214 289,208 289,202 289,196 289,190 289,184 289,178 289,172 289,166 289,160 289,154 289,148 289,142 289,136 289,130 289,124 289,118 289,112 288,106 285,100 280,94 278,88 277,82 274,76 270,70 264,64 255,58 241,52 236,46 220,40 213,34 197,28 178,22 164,16 154,10"
+            fill="url(#cardGrad)" stroke="url(#goldBorder)" stroke-width="2" stroke-linejoin="round" />
+        </svg>
+
+        <div class="bride-card-content">
+          <img src="./assets/bride-card-lotus.png" alt="" class="bride-card-top-lotus" draggable="false" />
+          
+          <div class="bride-card-art-wrap">
+            <img src="./assets/bride-event-2-sangeet.png" alt="Sangeet Couple Dancing" class="bride-card-art-img" draggable="false" />
+          </div>
+
+          <h3 class="bride-card-title">Sangeet</h3>
+
+          <div class="bride-card-divider" aria-hidden="true">
+            <span class="bride-card-divider-line"></span>
+            <span class="bride-card-divider-diamond">&#9670;</span>
+            <span class="bride-card-divider-line"></span>
+          </div>
+
+          <div class="bride-card-meta">
+            <div class="bride-meta-row">
+              <svg class="bride-meta-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+                <line x1="16" y1="2" x2="16" y2="6"></line>
+                <line x1="8" y1="2" x2="8" y2="6"></line>
+                <line x1="3" y1="10" x2="21" y2="10"></line>
+              </svg>
+              <span>01/02/27</span>
+            </div>
+            <div class="bride-meta-row">
+              <svg class="bride-meta-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <circle cx="12" cy="12" r="10"></circle>
+                <polyline points="12 6 12 12 16 14"></polyline>
+              </svg>
+              <span>07:00 PM</span>
+            </div>
+          </div>
+
+          <img src="./assets/bride-card-lotus.png" alt="" class="bride-card-bot-lotus" draggable="false" />
+        </div>
+      </article>
+
+      <!-- Card 3: Haldi -->
+      <article class="bride-card">
+        <svg class="bride-card-svg-bg" viewBox="0 0 295 495" preserveAspectRatio="none" aria-hidden="true">
+          <polygon points="147,6 142,10 133,16 118,22 99,28 83,34 77,40 60,46 56,52 42,58 33,64 27,70 23,76 20,82 19,88 17,94 12,100 9,106 8,112 8,118 8,124 8,130 8,136 8,142 8,148 8,154 8,160 8,166 8,172 8,178 8,184 8,190 8,196 8,202 8,208 8,214 8,220 8,226 8,232 8,238 8,244 8,250 8,256 8,262 8,268 8,274 8,280 8,286 8,292 8,298 8,304 8,310 8,316 8,322 8,328 8,334 8,340 8,346 8,352 8,358 8,364 8,370 8,376 8,382 8,388 8,394 8,400 8,406 8,412 8,418 8,424 8,430 8,436 10,442 12,448 16,454 20,460 26,466 35,472 55,478 60,484 147,492 238,484 243,478 263,472 271,466 277,460 281,454 285,448 287,442 289,436 289,430 289,424 289,418 289,412 289,406 289,400 289,394 289,388 289,382 289,376 289,370 289,364 289,358 289,352 289,346 289,340 289,334 289,328 289,322 289,316 289,310 289,304 289,298 289,292 289,286 289,280 289,274 289,268 289,262 289,256 289,250 289,244 289,238 289,232 289,226 289,220 289,214 289,208 289,202 289,196 289,190 289,184 289,178 289,172 289,166 289,160 289,154 289,148 289,142 289,136 289,130 289,124 289,118 289,112 288,106 285,100 280,94 278,88 277,82 274,76 270,70 264,64 255,58 241,52 236,46 220,40 213,34 197,28 178,22 164,16 154,10"
+            fill="url(#cardGrad)" stroke="url(#goldBorder)" stroke-width="2" stroke-linejoin="round" />
+        </svg>
+
+        <div class="bride-card-content">
+          <img src="./assets/bride-card-lotus.png" alt="" class="bride-card-top-lotus" draggable="false" />
+          
+          <div class="bride-card-art-wrap">
+            <img src="./assets/bride-event-3-haldi.png" alt="Haldi Turmeric Bowl Illustration" class="bride-card-art-img" draggable="false" />
+          </div>
+
+          <h3 class="bride-card-title">Haldi</h3>
+
+          <div class="bride-card-divider" aria-hidden="true">
+            <span class="bride-card-divider-line"></span>
+            <span class="bride-card-divider-diamond">&#9670;</span>
+            <span class="bride-card-divider-line"></span>
+          </div>
+
+          <div class="bride-card-meta">
+            <div class="bride-meta-row">
+              <svg class="bride-meta-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+                <line x1="16" y1="2" x2="16" y2="6"></line>
+                <line x1="8" y1="2" x2="8" y2="6"></line>
+                <line x1="3" y1="10" x2="21" y2="10"></line>
+              </svg>
+              <span>02/02/27</span>
+            </div>
+            <div class="bride-meta-row">
+              <svg class="bride-meta-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <circle cx="12" cy="12" r="10"></circle>
+                <polyline points="12 6 12 12 16 14"></polyline>
+              </svg>
+              <span>09:00 AM</span>
+            </div>
+          </div>
+
+          <img src="./assets/bride-card-lotus.png" alt="" class="bride-card-bot-lotus" draggable="false" />
+        </div>
+      </article>
+
+      <!-- Card 4: GrahShanti -->
+      <article class="bride-card">
+        <svg class="bride-card-svg-bg" viewBox="0 0 295 495" preserveAspectRatio="none" aria-hidden="true">
+          <polygon points="147,6 142,10 133,16 118,22 99,28 83,34 77,40 60,46 56,52 42,58 33,64 27,70 23,76 20,82 19,88 17,94 12,100 9,106 8,112 8,118 8,124 8,130 8,136 8,142 8,148 8,154 8,160 8,166 8,172 8,178 8,184 8,190 8,196 8,202 8,208 8,214 8,220 8,226 8,232 8,238 8,244 8,250 8,256 8,262 8,268 8,274 8,280 8,286 8,292 8,298 8,304 8,310 8,316 8,322 8,328 8,334 8,340 8,346 8,352 8,358 8,364 8,370 8,376 8,382 8,388 8,394 8,400 8,406 8,412 8,418 8,424 8,430 8,436 10,442 12,448 16,454 20,460 26,466 35,472 55,478 60,484 147,492 238,484 243,478 263,472 271,466 277,460 281,454 285,448 287,442 289,436 289,430 289,424 289,418 289,412 289,406 289,400 289,394 289,388 289,382 289,376 289,370 289,364 289,358 289,352 289,346 289,340 289,334 289,328 289,322 289,316 289,310 289,304 289,298 289,292 289,286 289,280 289,274 289,268 289,262 289,256 289,250 289,244 289,238 289,232 289,226 289,220 289,214 289,208 289,202 289,196 289,190 289,184 289,178 289,172 289,166 289,160 289,154 289,148 289,142 289,136 289,130 289,124 289,118 289,112 288,106 285,100 280,94 278,88 277,82 274,76 270,70 264,64 255,58 241,52 236,46 220,40 213,34 197,28 178,22 164,16 154,10"
+            fill="url(#cardGrad)" stroke="url(#goldBorder)" stroke-width="2" stroke-linejoin="round" />
+        </svg>
+
+        <div class="bride-card-content">
+          <img src="./assets/bride-card-lotus.png" alt="" class="bride-card-top-lotus" draggable="false" />
+          
+          <div class="bride-card-art-wrap">
+            <img src="./assets/bride-event-4-grahshanti.png" alt="Sacred Havan Fire Altar Illustration" class="bride-card-art-img" draggable="false" />
+          </div>
+
+          <h3 class="bride-card-title">GrahShanti</h3>
+
+          <div class="bride-card-divider" aria-hidden="true">
+            <span class="bride-card-divider-line"></span>
+            <span class="bride-card-divider-diamond">&#9670;</span>
+            <span class="bride-card-divider-line"></span>
+          </div>
+
+          <div class="bride-card-meta">
+            <div class="bride-meta-row">
+              <svg class="bride-meta-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+                <line x1="16" y1="2" x2="16" y2="6"></line>
+                <line x1="8" y1="2" x2="8" y2="6"></line>
+                <line x1="3" y1="10" x2="21" y2="10"></line>
+              </svg>
+              <span>02/02/27</span>
+            </div>
+            <div class="bride-meta-row">
+              <svg class="bride-meta-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <circle cx="12" cy="12" r="10"></circle>
+                <polyline points="12 6 12 12 16 14"></polyline>
+              </svg>
+              <span>10:30 AM</span>
+            </div>
+          </div>
+
+          <img src="./assets/bride-card-lotus.png" alt="" class="bride-card-bot-lotus" draggable="false" />
+        </div>
+      </article>
+
+      <!-- Card 5: Swaruchi Bhojan -->
+      <article class="bride-card">
+        <svg class="bride-card-svg-bg" viewBox="0 0 295 495" preserveAspectRatio="none" aria-hidden="true">
+          <polygon points="147,6 142,10 133,16 118,22 99,28 83,34 77,40 60,46 56,52 42,58 33,64 27,70 23,76 20,82 19,88 17,94 12,100 9,106 8,112 8,118 8,124 8,130 8,136 8,142 8,148 8,154 8,160 8,166 8,172 8,178 8,184 8,190 8,196 8,202 8,208 8,214 8,220 8,226 8,232 8,238 8,244 8,250 8,256 8,262 8,268 8,274 8,280 8,286 8,292 8,298 8,304 8,310 8,316 8,322 8,328 8,334 8,340 8,346 8,352 8,358 8,364 8,370 8,376 8,382 8,388 8,394 8,400 8,406 8,412 8,418 8,424 8,430 8,436 10,442 12,448 16,454 20,460 26,466 35,472 55,478 60,484 147,492 238,484 243,478 263,472 271,466 277,460 281,454 285,448 287,442 289,436 289,430 289,424 289,418 289,412 289,406 289,400 289,394 289,388 289,382 289,376 289,370 289,364 289,358 289,352 289,346 289,340 289,334 289,328 289,322 289,316 289,310 289,304 289,298 289,292 289,286 289,280 289,274 289,268 289,262 289,256 289,250 289,244 289,238 289,232 289,226 289,220 289,214 289,208 289,202 289,196 289,190 289,184 289,178 289,172 289,166 289,160 289,154 289,148 289,142 289,136 289,130 289,124 289,118 289,112 288,106 285,100 280,94 278,88 277,82 274,76 270,70 264,64 255,58 241,52 236,46 220,40 213,34 197,28 178,22 164,16 154,10"
+            fill="url(#cardGrad)" stroke="url(#goldBorder)" stroke-width="2" stroke-linejoin="round" />
+        </svg>
+
+        <div class="bride-card-content">
+          <img src="./assets/bride-card-lotus.png" alt="" class="bride-card-top-lotus" draggable="false" />
+          
+          <div class="bride-card-art-wrap">
+            <img src="./assets/bride-event-5-bhojan.png" alt="Indian Feast Thali Illustration" class="bride-card-art-img" draggable="false" />
+          </div>
+
+          <h3 class="bride-card-title">Swaruchi Bhojan</h3>
+
+          <div class="bride-card-divider" aria-hidden="true">
+            <span class="bride-card-divider-line"></span>
+            <span class="bride-card-divider-diamond">&#9670;</span>
+            <span class="bride-card-divider-line"></span>
+          </div>
+
+          <div class="bride-card-meta">
+            <div class="bride-meta-row">
+              <svg class="bride-meta-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+                <line x1="16" y1="2" x2="16" y2="6"></line>
+                <line x1="8" y1="2" x2="8" y2="6"></line>
+                <line x1="3" y1="10" x2="21" y2="10"></line>
+              </svg>
+              <span>02/02/27</span>
+            </div>
+            <div class="bride-meta-row">
+              <svg class="bride-meta-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <circle cx="12" cy="12" r="10"></circle>
+                <polyline points="12 6 12 12 16 14"></polyline>
+              </svg>
+              <span>06:00 PM</span>
+            </div>
+          </div>
+
+          <img src="./assets/bride-card-lotus.png" alt="" class="bride-card-bot-lotus" draggable="false" />
+        </div>
+      </article>
+
+      <!-- Card 6: Shubh Vivah -->
+      <article class="bride-card">
+        <svg class="bride-card-svg-bg" viewBox="0 0 295 495" preserveAspectRatio="none" aria-hidden="true">
+          <polygon points="147,6 142,10 133,16 118,22 99,28 83,34 77,40 60,46 56,52 42,58 33,64 27,70 23,76 20,82 19,88 17,94 12,100 9,106 8,112 8,118 8,124 8,130 8,136 8,142 8,148 8,154 8,160 8,166 8,172 8,178 8,184 8,190 8,196 8,202 8,208 8,214 8,220 8,226 8,232 8,238 8,244 8,250 8,256 8,262 8,268 8,274 8,280 8,286 8,292 8,298 8,304 8,310 8,316 8,322 8,328 8,334 8,340 8,346 8,352 8,358 8,364 8,370 8,376 8,382 8,388 8,394 8,400 8,406 8,412 8,418 8,424 8,430 8,436 10,442 12,448 16,454 20,460 26,466 35,472 55,478 60,484 147,492 238,484 243,478 263,472 271,466 277,460 281,454 285,448 287,442 289,436 289,430 289,424 289,418 289,412 289,406 289,400 289,394 289,388 289,382 289,376 289,370 289,364 289,358 289,352 289,346 289,340 289,334 289,328 289,322 289,316 289,310 289,304 289,298 289,292 289,286 289,280 289,274 289,268 289,262 289,256 289,250 289,244 289,238 289,232 289,226 289,220 289,214 289,208 289,202 289,196 289,190 289,184 289,178 289,172 289,166 289,160 289,154 289,148 289,142 289,136 289,130 289,124 289,118 289,112 288,106 285,100 280,94 278,88 277,82 274,76 270,70 264,64 255,58 241,52 236,46 220,40 213,34 197,28 178,22 164,16 154,10"
+            fill="url(#cardGrad)" stroke="url(#goldBorder)" stroke-width="2" stroke-linejoin="round" />
+        </svg>
+
+        <div class="bride-card-content">
+          <img src="./assets/bride-card-lotus.png" alt="" class="bride-card-top-lotus" draggable="false" />
+          
+          <div class="bride-card-art-wrap">
+            <img src="./assets/bride-event-6-vivah.png" alt="Wedding Mandap Illustration" class="bride-card-art-img" draggable="false" />
+          </div>
+
+          <h3 class="bride-card-title">Shubh Vivah</h3>
+
+          <div class="bride-card-divider" aria-hidden="true">
+            <span class="bride-card-divider-line"></span>
+            <span class="bride-card-divider-diamond">&#9670;</span>
+            <span class="bride-card-divider-line"></span>
+          </div>
+
+          <div class="bride-card-meta">
+            <div class="bride-meta-row">
+              <svg class="bride-meta-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+                <line x1="16" y1="2" x2="16" y2="6"></line>
+                <line x1="8" y1="2" x2="8" y2="6"></line>
+                <line x1="3" y1="10" x2="21" y2="10"></line>
+              </svg>
+              <span>02/02/27</span>
+            </div>
+            <div class="bride-meta-row">
+              <svg class="bride-meta-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <circle cx="12" cy="12" r="10"></circle>
+                <polyline points="12 6 12 12 16 14"></polyline>
+              </svg>
+              <span>08:15 PM</span>
+            </div>
+          </div>
+
+          <img src="./assets/bride-card-lotus.png" alt="" class="bride-card-bot-lotus" draggable="false" />
+        </div>
+      </article>
+
+    </section>
+
+    <!-- Bottom Lotus Divider Ornament -->
+    <div class="bride-bottom-divider" aria-hidden="true">
+      <img src="./assets/wedding_events_lotus_header.png" alt="" class="bride-bottom-lotus-img" draggable="false" />
+    </div>
+
+  </main>
+
+  <!-- Bottom-Left Corner Floral Blossom -->
+  <div class="bride-bottom-lotus-corner bride-bottom-lotus-corner--left" aria-hidden="true">
+    <img src="./assets/lotus_design-removebg-preview.png" alt="" class="bride-bottom-lotus-corner-img" draggable="false" />
+  </div>
+
+  <!-- Bottom-Right Corner Floral Blossom -->
+  <div class="bride-bottom-lotus-corner bride-bottom-lotus-corner--right" aria-hidden="true">
+    <img src="./assets/lotus_design-removebg-preview.png" alt="" class="bride-bottom-lotus-corner-img" draggable="false" />
+  </div>
+
+  <!-- Global Falling Petals & Golden Leaves Component -->
+  <script type="module" src="./js/falling-petals.js"></script>
+  <!-- Global Scroll-Controlled Animated Baby Elephant Component -->
+  <script type="module" src="./js/animated-elephant.js"></script>
+</body>
+</html>

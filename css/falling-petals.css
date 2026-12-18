@@ -1,0 +1,171 @@
+/* ==========================================================================
+   Royal Wedding Invitation — Global Falling Petals & Leaves Component
+   Continuous, smooth, romance-infused falling petals and golden leaves
+   across all pages and sections.
+   ========================================================================== */
+
+.global-falling-petals {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  height: 100dvh;
+  pointer-events: none;
+  overflow: hidden;
+  z-index: 90; /* Floats above background imagery, below navbar (1000) & modals (9999) */
+  user-select: none;
+  -webkit-user-select: none;
+  perspective: 800px;
+  contain: strict;
+}
+
+/* Individual falling particle container (Handles vertical fall & horizontal drift) */
+.g-fall-item {
+  position: absolute;
+  top: -80px;
+  left: var(--fall-left, 50%);
+  width: var(--size, 22px);
+  height: auto;
+  pointer-events: none;
+  user-select: none;
+  -webkit-user-drag: none;
+  will-change: transform, opacity;
+  animation-name: gFallDescent;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+  animation-duration: var(--fall-dur, 12s);
+  animation-delay: var(--fall-delay, 0s);
+  opacity: 0;
+}
+
+/* Sinusoidal sway & 3D rotation container */
+.g-fall-sway {
+  display: block;
+  width: 100%;
+  transform-style: preserve-3d;
+  will-change: transform;
+  animation-timing-function: ease-in-out;
+  animation-iteration-count: infinite;
+  animation-direction: alternate;
+  animation-duration: var(--sway-dur, 4s);
+  animation-delay: var(--sway-delay, 0s);
+}
+
+/* Base image styling */
+.g-fall-img {
+  display: block;
+  width: 100%;
+  height: auto;
+  pointer-events: none;
+  user-select: none;
+  -webkit-user-drag: none;
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+
+/* Specific styling & shadows for pink lotus/rose petals */
+.g-fall-item--petal .g-fall-sway {
+  animation-name: gPetalFlutter;
+  filter: drop-shadow(0 2px 4px rgba(220, 90, 120, 0.22));
+}
+
+/* Specific styling & shadows for golden metallic leaves */
+.g-fall-item--leaf .g-fall-sway {
+  animation-name: gLeafFlutter;
+  filter: drop-shadow(0 2px 4px rgba(180, 120, 40, 0.25));
+}
+
+/* Explicit CSS asset linkages for Vite bundling and standalone rendering */
+.g-fall-img--leaf-1 {
+  background-image: url('../assets/story-leaf-1.png');
+  aspect-ratio: 46 / 36;
+}
+
+.g-fall-img--leaf-2 {
+  background-image: url('../assets/story-leaf-2.png');
+  aspect-ratio: 41 / 78;
+}
+
+.g-fall-img--leaf-3 {
+  background-image: url('../assets/story-leaf-3.png');
+  aspect-ratio: 27 / 41;
+}
+
+.g-fall-img--petal-1 {
+  background-image: url('../assets/story-petal-1.png');
+  aspect-ratio: 45 / 21;
+}
+
+.g-fall-img--petal-2 {
+  background-image: url('../assets/story-petal-2.png');
+  aspect-ratio: 48 / 20;
+}
+
+.g-fall-img--petal-3 {
+  background-image: url('../assets/story-petal-3.png');
+  aspect-ratio: 45 / 21;
+}
+
+/* Vertical descent across full screen viewport */
+@keyframes gFallDescent {
+  0% {
+    opacity: 0;
+    transform: translateY(0) translateX(0);
+  }
+  6% {
+    opacity: var(--fall-opacity, 0.85);
+  }
+  90% {
+    opacity: var(--fall-opacity, 0.85);
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(calc(100vh + 140px)) translateX(var(--drift-x, 20px));
+  }
+}
+
+/* Petal gentle flutter & cupped 3D tumbling */
+@keyframes gPetalFlutter {
+  0% {
+    transform: translateX(calc(var(--sway-dist, 18px) * -1)) rotateZ(var(--rot-from, -25deg)) rotateX(15deg);
+  }
+  50% {
+    transform: translateX(0px) rotateZ(calc((var(--rot-from, -25deg) + var(--rot-to, 35deg)) / 2)) rotateX(45deg);
+  }
+  100% {
+    transform: translateX(var(--sway-dist, 18px)) rotateZ(var(--rot-to, 35deg)) rotateX(15deg);
+  }
+}
+
+/* Golden Leaf metallic watercolor float & tumbling */
+@keyframes gLeafFlutter {
+  0% {
+    transform: translateX(calc(var(--sway-dist, 20px) * -1)) rotateZ(var(--rot-from, 10deg)) rotateY(0deg) rotateX(20deg);
+  }
+  50% {
+    transform: translateX(0px) rotateZ(calc((var(--rot-from, 10deg) + var(--rot-to, 75deg)) / 2)) rotateY(180deg) rotateX(-20deg);
+  }
+  100% {
+    transform: translateX(var(--sway-dist, 20px)) rotateZ(var(--rot-to, 75deg)) rotateY(360deg) rotateX(20deg);
+  }
+}
+
+/* Mobile Screens (max-width: 768px): Reduce particle count for performance and zero clutter */
+@media screen and (max-width: 768px) {
+  .g-fall-item--desktop-only {
+    display: none !important;
+  }
+
+  .g-fall-item {
+    --sway-dist: 12px !important;
+  }
+}
+
+/* Accessibility: Respect user's motion preferences */
+@media (prefers-reduced-motion: reduce) {
+  .global-falling-petals {
+    display: none !important;
+  }
+}

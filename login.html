@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Admin Sign In | Purvita &amp; Akshat Wedding Wishes</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,400;1,600&family=Montserrat:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./css/admin.css" />
+    <!-- Global Falling Petals & Leaves Stylesheet -->
+  <link rel="stylesheet" href="./css/falling-petals.css">
+  <!-- Global Animated Baby Elephant Stylesheet -->
+  <link rel="stylesheet" href="./css/animated-elephant.css">
+</head>
+  <body>
+    <div class="admin-page-shell">
+      <main class="admin-login-main">
+        <section class="admin-login-card" aria-labelledby="loginPageHeading">
+          <header class="admin-login-header">
+            <a class="admin-brand-mark" href="./main.html" aria-label="Return to Purvita & Akshat wedding website">
+              <img class="admin-brand-lotus" src="./assets/lotus 0.png" alt="Lotus emblem" />
+              <span class="admin-brand-text">
+                <span class="admin-brand-eyebrow">Royal Wedding Portal</span>
+                <span class="admin-brand-names">Purvita &amp; Akshat</span>
+              </span>
+            </a>
+
+            <div class="admin-lotus-divider" aria-hidden="true">
+              <img src="./assets/lotus_logo_line-removebg-preview.png" alt="" />
+            </div>
+
+            <p class="admin-login-eyebrow">Protected Access</p>
+            <h1 id="loginPageHeading" class="admin-login-title">Admin Sign In</h1>
+            <p class="admin-login-subtitle">Sign in with your Supabase administrator account to review guest wishes.</p>
+          </header>
+
+          <form id="adminLoginForm" class="admin-login-form" action="javascript:void(0);" method="post" novalidate>
+            <div class="admin-field">
+              <label class="admin-label" for="adminEmail">Admin Email</label>
+              <input
+                type="email"
+                id="adminEmail"
+                name="email"
+                class="admin-input"
+                autocomplete="email"
+                placeholder="admin@example.com"
+                required
+              />
+            </div>
+
+            <div class="admin-field">
+              <label class="admin-label" for="adminPassword">Password</label>
+              <input
+                type="password"
+                id="adminPassword"
+                name="password"
+                class="admin-input"
+                autocomplete="current-password"
+                placeholder="Enter your password"
+                required
+              />
+            </div>
+
+            <p id="loginFeedback" class="admin-feedback" role="status" aria-live="polite" hidden></p>
+
+            <button type="submit" id="loginSubmitBtn" class="admin-btn admin-btn--primary">
+              <span class="admin-spinner" aria-hidden="true"></span>
+              <span class="admin-btn-label">Sign In to Dashboard</span>
+            </button>
+          </form>
+
+          <footer class="admin-login-footer">
+            <span>Authenticated admins only</span>
+            <a class="admin-text-link" href="./main.html#wishes">&larr; Back to Wedding Site</a>
+          </footer>
+        </section>
+      </main>
+    </div>
+
+    <script>
+      // Fallback safeguard if ES module is blocked (e.g. file:// protocol) or delayed
+      (function () {
+        var form = document.getElementById('adminLoginForm');
+        var submitBtn = document.getElementById('loginSubmitBtn');
+        var feedback = document.getElementById('loginFeedback');
+        if (!form || !submitBtn) return;
+
+        function fallbackHandler(e) {
+          if (!window.__adminLoginInitialized) {
+            e.preventDefault();
+            e.stopPropagation();
+            if (feedback) {
+              feedback.classList.remove('is-success', 'is-loading');
+              feedback.classList.add('is-error');
+              if (window.location.protocol === 'file:') {
+                feedback.textContent =
+                  'Admin login requires running via a local web server (e.g. "npm run dev"). Opening via file:// is blocked by browser module security.';
+              } else {
+                feedback.textContent =
+                  'Authentication module is loading. Please ensure your development server ("npm run dev") is running.';
+              }
+              feedback.hidden = false;
+            }
+          }
+        }
+
+        form.addEventListener('submit', fallbackHandler);
+        submitBtn.addEventListener('click', fallbackHandler);
+      })();
+    </script>
+    <script type="module" src="./js/login.js"></script>
+    <!-- Global Falling Petals & Golden Leaves Component -->
+  <script type="module" src="./js/falling-petals.js"></script>
+  <!-- Global Scroll-Controlled Animated Baby Elephant Component -->
+  <script type="module" src="./js/animated-elephant.js"></script>
+</body>
+</html>
+
