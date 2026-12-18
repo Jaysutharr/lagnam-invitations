@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lagnam — Royal Wedding Invitation</title>
+  <meta name="description" content="Lagnam — A grand royal Indian wedding celebration. Step through the carved palace doors into an unforgettable union.">
+  
+  <!-- Google Fonts: Cinzel & Playfair Display for royal Indian wedding aesthetic -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+  
+  <!-- Entrance Page Stylesheet -->
+  <!-- Global Falling Petals & Leaves Stylesheet -->
+  <!-- Global Animated Baby Elephant Stylesheet -->
+  <script type="module" crossorigin src="/assets/main-CMTMKNbc.js"></script>
+  <link rel="modulepreload" crossorigin href="/assets/animated-elephant-B4_JCjJ9.js">
+  <link rel="stylesheet" crossorigin href="/assets/animated-elephant-DGbSIuvN.css">
+  <link rel="stylesheet" crossorigin href="/assets/main-BdPIQFZM.css">
+</head>
+<body>
+
+  <!-- ======================================================================
+       PART 1: ENTRANCE DOOR PORTAL
+       ====================================================================== -->
+  <main id="entrancePortal" 
+        class="entrance-portal" 
+        role="button" 
+        tabindex="0" 
+        aria-label="Click to open the palace doors and enter Lagnam wedding invitation" 
+        aria-expanded="false">
+
+    <!-- Area Behind Doors: Palace Ambient Glow + Part 2 Connector Slot -->
+    <div id="behindDoorsContent" class="behind-doors-content">
+      <div class="ambient-glow-layer" aria-hidden="true"></div>
+
+      <!-- 
+        ==================================================================
+        PART 2 HOOK: Your next website section will be placed here.
+        Currently styled as an elegant royal placeholder so the page never
+        shows an empty void.
+        ==================================================================
+      -->
+      <section id="nextSectionPlaceholder" class="next-section-placeholder" aria-label="Wedding Invitation Welcome">
+        <span class="placeholder-badge">Shubh Vivah</span>
+        <div class="lagnam-cta-group">
+          <h1 class="placeholder-title">
+            <a href="./main.html" id="lagnamEnterLink" class="placeholder-title-link">Lagnam</a>
+          </h1>
+          <!-- Hand-drawn curved pointer arrow (SVG/CSS animation inspired by 1234.mp4) -->
+          <svg class="lagnam-pointer-arrow" viewBox="0 0 76 64" fill="none" aria-hidden="true">
+            <path class="lagnam-arrow-stem" pathLength="100"
+              d="M 66 8 C 58 29, 41 44, 13 50"
+              stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+            <path class="lagnam-arrow-head" pathLength="100"
+              d="M 24 41 L 11 50.5 L 22 59"
+              stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </div>
+        <a href="./main.html" class="lagnam-enter-label" tabindex="-1" aria-hidden="true">
+          <span class="lagnam-enter-text lagnam-enter-text--desktop">Click to Enter</span>
+          <span class="lagnam-enter-text lagnam-enter-text--mobile">Tap to Enter</span>
+        </a>
+        <p class="placeholder-subtitle">Two souls, two families, one eternal bond</p>
+      </section>
+    </div>
+
+    <!-- Volumetric light beam that bursts from the seam during opening -->
+    <div class="seam-light" aria-hidden="true"></div>
+
+    <!-- 3D Doors Stage Assembly -->
+    <div class="doors-stage" id="doorsStage" aria-hidden="true">
+      <!-- Left Door Panel -->
+      <div class="door-panel door-panel--left" id="leftDoor">
+        <!-- Desktop image (16:9 widescreen) -->
+        <img src="/assets/leftdoor-BDmjh565.png" 
+             alt="Ornate carved teak wood left door panel" 
+             class="door-image door-image--desktop" 
+             draggable="false" />
+        <!-- Mobile image (portrait) -->
+        <img src="/assets/left%20door-BaezgowI.png" 
+             alt="Ornate carved teak wood left door panel (portrait)" 
+             class="door-image door-image--mobile" 
+             draggable="false" />
+        <div class="door-shade"></div>
+      </div>
+
+      <!-- Right Door Panel -->
+      <div class="door-panel door-panel--right" id="rightDoor">
+        <!-- Desktop image (16:9 widescreen) -->
+        <img src="/assets/rightdoor-Dby8dR_8.png" 
+             alt="Ornate carved teak wood right door panel" 
+             class="door-image door-image--desktop" 
+             draggable="false" />
+        <!-- Mobile image (portrait) -->
+        <img src="/assets/right%20door-DgR9gVZt.png" 
+             alt="Ornate carved teak wood right door panel (portrait)" 
+             class="door-image door-image--mobile" 
+             draggable="false" />
+        <div class="door-shade"></div>
+      </div>
+    </div>
+
+    <!-- Elegant Call-To-Action Hint (Fades out when doors start opening) -->
+    <aside class="entrance-hint" aria-hidden="true">
+      <div class="hint-line"></div>
+      <span class="hint-text">Click to Enter</span>
+      <div class="hint-line"></div>
+    </aside>
+
+  </main>
+
+  <!-- Shankh Opening Sound Effect (Preloaded for instant playback on interaction) -->
+  <audio id="shankhAudio" src="/assets/shankh-CfyronG1.mp3" preload="auto" aria-hidden="true"></audio>
+
+  <!-- Door Animation & Interaction Controller -->
+  <!-- Global Falling Petals & Golden Leaves Component -->
+  <!-- Global Scroll-Controlled Animated Baby Elephant Component -->
+</body>
+</html>

@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Wishes Admin Dashboard | Purvita &amp; Akshat</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,400;1,600&family=Montserrat:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+    <!-- Global Falling Petals & Leaves Stylesheet -->
+  <!-- Global Animated Baby Elephant Stylesheet -->
+  <script type="module" crossorigin src="/assets/admin-DD9WoOym.js"></script>
+  <link rel="modulepreload" crossorigin href="/assets/supabaseClient-xisvLR-t.js">
+  <link rel="modulepreload" crossorigin href="/assets/animated-elephant-B4_JCjJ9.js">
+  <link rel="modulepreload" crossorigin href="/assets/auth-DzSSVqGS.js">
+  <link rel="modulepreload" crossorigin href="/assets/wishes-board-UCN69Zsh.js">
+  <link rel="stylesheet" crossorigin href="/assets/animated-elephant-DGbSIuvN.css">
+  <link rel="stylesheet" crossorigin href="/assets/admin-CWhy4emg.css">
+</head>
+  <body>
+    <div class="admin-page-shell">
+      <div id="adminAppShell" class="admin-shell">
+        <header class="admin-topbar">
+          <a class="admin-brand-mark" href="./main.html">
+            <img class="admin-brand-lotus" src="/assets/lotus%200-D7eDbGIZ.png" alt="Lotus emblem" />
+            <span class="admin-brand-text">
+              <span class="admin-brand-eyebrow">Admin Dashboard</span>
+              <span class="admin-brand-names">Purvita &amp; Akshat</span>
+            </span>
+          </a>
+
+          <div class="admin-topbar-actions">
+            <span id="adminUserEmail" class="admin-user-pill" hidden></span>
+            <a class="admin-btn admin-btn--secondary" href="./wedding-wishes.html">Public Wishes</a>
+            <a class="admin-btn admin-btn--secondary" href="./main.html#wishes">View Website</a>
+            <button type="button" id="adminRefreshBtn" class="admin-btn admin-btn--secondary">Refresh</button>
+            <button type="button" id="adminLogoutBtn" class="admin-btn admin-btn--primary" hidden>Log Out</button>
+          </div>
+        </header>
+
+        <section class="admin-hero-banner" aria-labelledby="dashboardHeading">
+          <div>
+            <p class="admin-hero-eyebrow">Heartfelt Guestbook</p>
+            <h1 id="dashboardHeading" class="admin-hero-title">Submitted Wedding Wishes</h1>
+            <p class="admin-hero-subtitle">Read, search, and sort heartfelt blessings sent by wedding guests.</p>
+          </div>
+
+          <div class="admin-stats-group" aria-label="Wishes summary">
+            <div class="admin-stat-box">
+              <strong id="wishesTotalCount">0</strong>
+              <span>Total Wishes</span>
+            </div>
+            <div class="admin-stat-box">
+              <strong id="wishesVisibleCount">0</strong>
+              <span>Showing</span>
+            </div>
+          </div>
+        </section>
+
+        <section class="admin-toolbar" aria-label="Search and sort wishes">
+          <div class="admin-field">
+            <label class="admin-label" for="wishesSearchInput">Search Wishes</label>
+            <div class="admin-search-wrap">
+              <input
+                type="search"
+                id="wishesSearchInput"
+                class="admin-input"
+                placeholder="Search by guest name or wish message..."
+              />
+              <button type="button" id="wishesClearSearchBtn" class="admin-btn admin-btn--secondary" hidden>Clear</button>
+            </div>
+          </div>
+
+          <div class="admin-field admin-sort-wrap">
+            <label class="admin-label" for="wishesSortSelect">Sort By</label>
+            <select id="wishesSortSelect" class="admin-select">
+              <option value="newest">Newest First</option>
+              <option value="oldest">Oldest First</option>
+              <option value="name-asc">Guest Name (A &ndash; Z)</option>
+              <option value="name-desc">Guest Name (Z &ndash; A)</option>
+            </select>
+          </div>
+        </section>
+
+        <p id="adminStatusBanner" class="admin-feedback" role="status" aria-live="polite" hidden></p>
+
+        <main aria-label="Guest wishes list">
+          <div id="adminWishesList" class="admin-wishes-list"></div>
+        </main>
+      </div>
+    </div>
+
+    <div id="deleteConfirmModal" class="admin-modal" role="dialog" aria-modal="true" aria-labelledby="deleteModalTitle" hidden>
+      <div class="admin-modal-backdrop" data-delete-close></div>
+      <div class="admin-modal-card">
+        <h2 id="deleteModalTitle" class="admin-modal-title">Delete Wedding Wish?</h2>
+        <p class="admin-modal-body">
+          Are you sure you want to permanently remove the wish from <strong id="deleteTargetGuest"></strong>? This action cannot be undone.
+        </p>
+        <div class="admin-modal-actions">
+          <button type="button" class="admin-btn admin-btn--secondary" data-delete-close>Cancel</button>
+          <button type="button" id="confirmDeleteWishBtn" class="admin-btn admin-btn--danger">
+            <span class="admin-spinner" aria-hidden="true"></span>
+            <span class="admin-btn-label">Delete Wish</span>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Global Falling Petals & Golden Leaves Component -->
+  <!-- Global Scroll-Controlled Animated Baby Elephant Component -->
+</body>
+</html>
+
