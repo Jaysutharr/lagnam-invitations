@@ -1,6 +1,5 @@
 # Lagnam — Purvita & Akshat Wedding Invitation
 
-https://lagnam-invitations.netlify.app/
 A royal Indian wedding invitation website built with **Vite**, **HTML5/CSS3**, **Vanilla ES Modules**, and **Supabase**.
 
 - **Wedding Date:** 02 February 2027 (10:00 AM – 10:00 PM IST)
